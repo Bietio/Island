@@ -1,0 +1,10 @@
+#Jesus is king
+---
+name: Island
+main: Island\Loader
+version: 1.0.0
+api: 2.0.0
+depend: [SmartCommand]
+author: Bietio
+website: https://github.com/Bietio/Island
+...
